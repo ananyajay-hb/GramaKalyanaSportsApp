@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "804955987834",
+    "firebase_url": "https://gramakalyana-d76fe-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "gramakalyana-d76fe",
+    "storage_bucket": "gramakalyana-d76fe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804955987834:android:2789acf65dd45635a3c0c3",
+        "android_client_info": {
+          "package_name": "com.example.gramakalyana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmJL5kfFGptyefwau9XErG-_WDKIloNmo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

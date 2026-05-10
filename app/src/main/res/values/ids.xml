@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <item name="name_tag" type="id"/>
+    <item name="age_tag" type="id"/>
+    <item name="role_tag" type="id"/>
+
+</resources>
